@@ -1,0 +1,139 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   Resolve Design System — shared across company internal apps
+   All colors are HSL. Components must use semantic tokens only.
+   ============================================================ */
+
+@layer base {
+  :root {
+    /* Surface */
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    /* Brand — safety amber */
+    --primary: 28 100% 55%;
+    --primary-foreground: 0 0% 100%;
+    --brand: 28 100% 55%;
+    --brand-foreground: 0 0% 100%;
+
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 210 40% 96%;
+    --accent-foreground: 222 47% 11%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 28 100% 55%;
+
+    --radius: 0.625rem;
+
+    /* Status tokens — used by every company app */
+    --status-open: 0 84% 60%;
+    --status-progress: 38 92% 50%;
+    --status-validation: 217 91% 60%;
+    --status-closed: 142 71% 45%;
+    --status-overdue: 0 84% 50%;
+
+    /* Age tokens (dashboard row coloring) */
+    --age-fresh: 142 71% 45%;
+    --age-warn: 38 92% 50%;
+    --age-late: 0 84% 50%;
+
+    /* Elevation */
+    --shadow-sm: 0 1px 2px 0 hsl(222 47% 11% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(222 47% 11% / 0.08), 0 2px 4px -2px hsl(222 47% 11% / 0.06);
+    --shadow-lg: 0 10px 25px -5px hsl(222 47% 11% / 0.10);
+
+    --gradient-brand: linear-gradient(135deg, hsl(28 100% 55%), hsl(20 95% 50%));
+
+    /* Sidebar (kept for shadcn sidebar component) */
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 222 47% 11%;
+    --sidebar-primary: 28 100% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 40% 96%;
+    --sidebar-accent-foreground: 222 47% 11%;
+    --sidebar-border: 214 32% 91%;
+    --sidebar-ring: 28 100% 55%;
+  }
+
+  .dark {
+    --background: 222 47% 4%;
+    --foreground: 210 40% 98%;
+    --card: 222 47% 6%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222 47% 6%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 28 100% 55%;
+    --primary-foreground: 222 47% 6%;
+    --brand: 28 100% 55%;
+    --brand-foreground: 222 47% 6%;
+
+    --secondary: 217 33% 12%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217 33% 12%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 217 33% 14%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 72% 50%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217 33% 14%;
+    --input: 217 33% 14%;
+    --ring: 28 100% 55%;
+
+    --status-open: 0 84% 62%;
+    --status-progress: 38 92% 55%;
+    --status-validation: 217 91% 65%;
+    --status-closed: 142 71% 50%;
+    --status-overdue: 0 84% 55%;
+
+    --age-fresh: 142 71% 50%;
+    --age-warn: 38 92% 55%;
+    --age-late: 0 84% 55%;
+
+    --shadow-sm: 0 1px 2px 0 hsl(0 0% 0% / 0.4);
+    --shadow-md: 0 4px 6px -1px hsl(0 0% 0% / 0.5);
+    --shadow-lg: 0 10px 25px -5px hsl(0 0% 0% / 0.6);
+
+    --sidebar-background: 222 47% 4%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 28 100% 55%;
+    --sidebar-primary-foreground: 222 47% 6%;
+    --sidebar-accent: 217 33% 12%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 217 33% 14%;
+    --sidebar-ring: 28 100% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  code, kbd, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+  }
+}
